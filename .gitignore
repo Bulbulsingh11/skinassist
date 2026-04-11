@@ -1,0 +1,26 @@
+# Environments
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Database
+*.db
+*.sqlite3
+skinassist.db
+
+# Test images and scratch
+test.jpg
+result.png
+scratch/
+
+# Environment variables
+.env
