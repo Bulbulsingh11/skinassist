@@ -22,5 +22,10 @@ test.jpg
 result.png
 scratch/
 
+# Node
+node_modules/
+dist/
+build/
+
 # Environment variables
 .env
