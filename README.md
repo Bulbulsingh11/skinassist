@@ -1,3 +1,7 @@
+![Python](https://img.shields.io/badge/Python-3.10-blue)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.100-green)
+![PyTorch](https://img.shields.io/badge/PyTorch-2.0-red)
+![License](https://img.shields.io/badge/License-MIT-yellow)
 # SkinAssist 🩺
 
 Real-time skin disease detection using AI.
