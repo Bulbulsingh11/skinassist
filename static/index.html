@@ -728,7 +728,7 @@
     list.innerHTML = '<div style="text-align:center;padding:40px;color:var(--muted)">Loading history...</div>';
     
     try {
-      const r = await fetch(`${API}/timeline/${phone}`);
+      const r = await fetch(`${API}/timeline/get/${phone}`);
       const items = await r.json();
       
       if (!items.length) {

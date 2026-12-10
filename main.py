@@ -470,6 +470,7 @@ def analyze_image(img: Image.Image) -> dict:
     # 1. Disease classification
     if hf_model and image_processor:
         inputs = image_processor(images=img_resized, return_tensors="pt")
+        inputs = {k: v.to(device) for k, v in inputs.items()}
         with torch.no_grad():
             outputs = hf_model(**inputs)
 
